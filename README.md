@@ -1,15 +1,7 @@
-# 20261R0136COSE362 — Synthetic Early Degradation Generation
-
-# Each student should create a personal GitHub account and upload the project code to a public repository using the following format:
-
--
-## Team I4 — AI + Logistics Supply Chain
-
-**Course**: COSE362 Machine Learning | Korea University | 2026 Spring
-
+# Synthetic Early Degradation Generation
 ---
 
-## Project Overview
+## Project Overviewhttps://github.com/hazimxm04/20261R0136COSE362/tree/main
 
 This project explores synthetic early bearing fault data generation 
 using GAN-based models on the CWRU bearing dataset.
@@ -36,7 +28,7 @@ accuracy** — only **3.16% gap from the real data baseline**.
 
 **`TeamI4_final_submission.ipynb`** is the official final submission for Team I4.
 
-It contains the full pipeline:
+Model pipeline:
 - Data loading and preprocessing (CWRU dataset)
 - Window size selection experiment
 - GAN family training (E1–E9 experiments + F1 2D)
@@ -50,17 +42,6 @@ It contains the full pipeline:
 Pre-trained model checkpoints are stored on Google Drive.
 *https://drive.google.com/drive/folders/1NylCk_K50v5zTm0PiUd2SSQ87efR3Ldn?usp=sharing*
 
----
-
-## Team Members
-
-| Name | Student ID |
-|------|------------|
-마랄마 (2022320170) 
-ABDULLAH FERAS MOHAMMED HASSAN (2024320052) 
-마히라 소피아 (2023320033)
-하짐 (2024320103) 
-아흐마드 나우팔 (2023320085)
 ---
 
 ## Key Results
